@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof of the xz-Conjecture"
+  description: >-
+    Self-contained pure-Init Lean 4.35.0 kernel proof refuting the xz-conjecture (following Christopher D. Long, arXiv:2607.19012, July 2026) via the explicit Laurent polynomials f(x, z) = (1 - z^(-1))((1 - x) + x z) and g(x, z) = z^(-1), proving I(f^n) = 0 and I(g * f^n) = (-1)^(n - 1) / (n + 1) != 0 for all n >= 1.
+  authors:
+    - name: "77ig"
+      github: "77ig"
+  license: "MIT"
+  responsible_maintainers:
+    - name: "77ig"
+      github: "77ig"
+
+classification:
+  arxiv:
+    - "math.AC"
+    - "math.RA"
+  msc2020:
+    - "13F20"
+    - "43A80"
+
+sources:
+  - title: "Counterexamples to the xz-Conjecture and the Mathieu Conjecture for SU(2)"
+    authors:
+      - name: "Christopher D. Long"
+    id: "arXiv:2607.19012"
+    type: "paper"
+    relationship: "formalizes"
+  - title: "On the Mathieu conjecture for SU(2)"
+    authors:
+      - name: "Michael Mueger"
+      - name: "Lars Tuset"
+    type: "paper"
+    relationship: "background"
+
+status:
+  scope: >-
+    Complete self-contained formalization of rational Laurent polynomial arithmetic, operational equivalence under the xz-integral, the binomial theorem, Euler beta integral identities, and the disproof of the xz-conjecture using only Init.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  review:
+    status: "self-assessed"
+    reviewers:
+      - "77ig"
+    notes: "Compiled cleanly under Lean 4.35.0 (Init only) and verified across independent kernels."
